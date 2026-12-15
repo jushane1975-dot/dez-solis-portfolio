@@ -1,1126 +1,450 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dez Solis | Google Ads, Local SEO & Marketing Automation Specialist</title>
-  <meta name="description" content="Portfolio of Dez Solis — Google Ads, Local SEO, GoHighLevel Automation, and AI Web App Specialist helping businesses scale across Davao City, the Philippines, and Australia." />
-
-  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'sans-serif'],
-          },
-          colors: {
-            berry: {
-              950: '#2d1022',
-              900: '#4a1535',
-              800: '#831843',
-              700: '#9d174d',
-              600: '#be185d',
-              500: '#db2777',
-            },
-            roseblush: {
-              50: '#fff9fb',
-              100: '#fdf2f6',
-              200: '#fce7ef',
-              300: '#fbcfe8',
-              400: '#f9a8d4',
-              border: '#f3d4e1',
-            },
-            plum: {
-              900: '#1f121b',
-              700: '#4a3242',
-              500: '#76586b',
-            }
-          }
-        }
-      }
-    };
-  </script>
-
-  <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <style>
-    /* Custom subtle dot pattern for the rich berry hero backdrop */
-    .hero-pattern {
-      background-color: #2d1022;
-      background-image:
-        radial-gradient(circle at 82% 20%, rgba(219, 39, 119, 0.28) 0%, transparent 45%),
-        radial-gradient(circle at 15% 80%, rgba(249, 168, 212, 0.14) 0%, transparent 45%),
-        linear-gradient(135deg, #2d1022 0%, #4a1535 100%);
-    }
-
-    .hero-grid-overlay {
-      background-size: 28px 28px;
-      background-image: radial-gradient(rgba(251, 207, 232, 0.12) 1px, transparent 1px);
-    }
-
-    /* Smooth modal transition */
-    .modal-backdrop {
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dez Solis | Google Ads, Local SEO & Marketing Automation Specialist</title>
+<meta name="description" content="Portfolio of Dez Solis — Google Ads, Local SEO, GoHighLevel Automation, and AI Web App Specialist helping local businesses grow in Davao City and the Philippines. Open to remote clients.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dez Solis | Google Ads, Local SEO & Marketing Automation Specialist">
+<meta property="og:description" content="Google Ads, Local SEO and automation for local service businesses. Live projects and case studies.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📈%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],display:['Plus Jakarta Sans','sans-serif']},colors:{
+berry:{950:'#2d1022',900:'#4a1535',800:'#831843',700:'#9d174d',600:'#be185d',500:'#db2777'},
+roseblush:{50:'#fff9fb',100:'#fdf2f6',200:'#fce7ef',300:'#fbcfe8',400:'#f9a8d4',border:'#f3d4e1'},
+plum:{900:'#1f121b',700:'#4a3242',500:'#76586b'}}}}};
+</script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<style type="text/tailwindcss">
+@layer components{
+.wrap{@apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8}
+.sec{@apply py-16 sm:py-24 border-b border-roseblush-border}
+.tag{@apply inline-block px-3 py-1 rounded-full bg-roseblush-200 text-berry-700 text-xs font-bold uppercase tracking-wider mb-3}
+.h2{@apply font-display font-extrabold text-2xl sm:text-4xl text-plum-900 tracking-tight mb-3}
+.txt{@apply text-sm sm:text-base text-plum-700 leading-relaxed}
+.card{@apply rounded-2xl bg-white border border-roseblush-border p-6 sm:p-8 shadow-sm}
+.btn{@apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-white text-sm font-semibold shadow-sm transition-all active:scale-95}
+.btn-b{@apply bg-berry-600 hover:bg-berry-700}
+.ico{@apply w-12 h-12 rounded-xl bg-roseblush-100 border border-roseblush-300 text-berry-700 flex items-center justify-center mb-5}
+.chip{@apply px-2.5 py-1 rounded-lg bg-white border border-roseblush-border text-[11px] font-medium text-plum-700}
+.stat{@apply rounded-2xl bg-white/[0.07] border border-roseblush-300/20 p-5 backdrop-blur-sm}
+.stat b{@apply block font-display font-extrabold text-2xl sm:text-3xl text-roseblush-300 mb-1}
+.stat p{@apply text-xs sm:text-sm text-pink-100/85 leading-snug}
+.ab{@apply px-3 py-1.5 rounded-xl bg-white border border-roseblush-border}
+.inp{@apply w-full px-4 py-3 rounded-xl bg-white border border-roseblush-border text-sm text-plum-900 focus:outline-none focus:ring-2 focus:ring-berry-600/30 focus:border-berry-600}
+.lbl{@apply block text-xs font-semibold text-plum-900 mb-1.5}
+}
+</style>
+<style>
+.hero-pattern{background-color:#2d1022;background-image:radial-gradient(circle at 82% 20%,rgba(219,39,119,.28) 0%,transparent 45%),radial-gradient(circle at 15% 80%,rgba(249,168,212,.14) 0%,transparent 45%),linear-gradient(135deg,#2d1022 0%,#4a1535 100%)}
+.hero-grid{background-size:28px 28px;background-image:radial-gradient(rgba(251,207,232,.12) 1px,transparent 1px)}
+.mb{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+</style>
 </head>
 <body class="bg-roseblush-50 text-plum-900 font-sans antialiased selection:bg-berry-600 selection:text-white">
 
-  <!-- =========================================================
-       1. STICKY RESPONSIVE NAVBAR
-  ========================================================== -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-roseblush-border shadow-sm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16 sm:h-20">
-        <!-- Brand Monogram & Name -->
-        <a href="#about" class="flex items-center gap-3 group focus:outline-none">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-berry-700 to-berry-950 text-white font-display font-extrabold text-base flex items-center justify-center shadow-md shadow-berry-700/20 group-hover:scale-105 transition-transform">
-            DS
-          </div>
-          <div class="flex flex-col">
-            <span class="font-display font-bold text-lg text-plum-900 tracking-tight leading-none">Dez Solis</span>
-            <span class="text-[11px] font-medium text-berry-700 mt-0.5">Growth &amp; Automation</span>
-          </div>
-        </a>
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-roseblush-border shadow-sm">
+  <div class="wrap flex items-center justify-between h-16 sm:h-20">
+    <a href="#home" class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-berry-700 to-berry-950 text-white font-display font-extrabold flex items-center justify-center shadow-md">DS</div>
+      <div class="flex flex-col"><span class="font-display font-bold text-lg leading-none">Dez Solis</span><span class="text-[11px] font-medium text-berry-700 mt-0.5">Growth &amp; Automation</span></div>
+    </a>
+    <nav id="nav-d" class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-plum-700"></nav>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="btn btn-b hidden sm:inline-flex"><i data-lucide="calendar-check" class="w-4 h-4"></i><span>Book Free Consultation</span></a>
+      <button id="mbtn" type="button" aria-label="Toggle navigation menu" class="md:hidden p-2.5 rounded-xl bg-roseblush-100 border border-roseblush-border"><i data-lucide="menu" class="w-5 h-5"></i></button>
+    </div>
+  </div>
+  <div id="mmenu" class="hidden md:hidden bg-white border-t border-roseblush-border px-4 pt-3 pb-5 space-y-2 shadow-lg"></div>
+</header>
 
-        <!-- Desktop Navigation Links -->
-        <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-plum-700">
-          <a href="#about" class="hover:text-berry-600 transition-colors py-2">About</a>
-          <a href="#services" class="hover:text-berry-600 transition-colors py-2">Services</a>
-          <a href="#projects" class="hover:text-berry-600 transition-colors py-2">Featured Projects</a>
-          <a href="#pricing" class="hover:text-berry-600 transition-colors py-2">Pricing/Packages</a>
-          <a href="#contact" class="hover:text-berry-600 transition-colors py-2">Contact</a>
-        </nav>
-
-        <!-- Desktop CTA & Mobile Menu Button -->
-        <div class="flex items-center gap-3">
-          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-sm font-semibold shadow-md shadow-berry-600/20 transition-all active:scale-95">
-            <i data-lucide="calendar-check" class="w-4 h-4"></i>
-            <span>Book Free Consultation</span>
-          </a>
-
-          <!-- Mobile Hamburger Toggle -->
-          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-plum-900 bg-roseblush-100 hover:bg-roseblush-200 border border-roseblush-border transition-colors">
-            <i data-lucide="menu" class="w-5 h-5"></i>
-          </button>
-        </div>
+<section id="home" class="hero-pattern relative overflow-hidden text-white">
+  <div class="hero-grid absolute inset-0 pointer-events-none"></div>
+  <div class="wrap relative py-16 sm:py-24">
+    <div class="max-w-3xl">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-roseblush-300/30 text-roseblush-300 text-xs sm:text-sm font-medium mb-6">
+        <span class="w-2 h-2 rounded-full bg-roseblush-400 animate-pulse"></span><span>Google Ads, Local SEO &amp; Marketing Automation Specialist</span>
+      </div>
+      <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] leading-[1.15] tracking-tight mb-6">Helping Businesses Scale with <span class="text-transparent bg-clip-text bg-gradient-to-r from-roseblush-300 via-pink-200 to-roseblush-400">Google Ads, Local SEO &amp; Smart Automation</span></h1>
+      <p class="text-base sm:text-lg text-pink-100/90 leading-relaxed mb-8 max-w-2xl">Hi! I'm <strong class="text-white font-semibold">Dez Solis</strong> — a performance-focused digital specialist helping local service businesses, e-commerce brands, and growing teams generate qualified leads, rank on Google Search &amp; Maps, and automate repetitive workflows across <strong class="text-roseblush-300 font-medium">Davao City</strong> and the <strong class="text-roseblush-300 font-medium">Philippines</strong> — and open to remote clients abroad.</p>
+      <div class="flex flex-col sm:flex-row gap-3.5 mb-14">
+        <a href="#contact" class="btn btn-b !px-6 !py-3.5 border border-roseblush-400/30"><i data-lucide="sparkles" class="w-4 h-4"></i><span>Book Free Consultation</span></a>
+        <a href="#projects" class="btn !px-6 !py-3.5 bg-white/10 hover:bg-white/15 border border-white/20"><span>Explore Live Projects</span><i data-lucide="arrow-down-right" class="w-4 h-4 text-roseblush-300"></i></a>
       </div>
     </div>
-
-    <!-- Mobile Dropdown Menu -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-roseblush-border px-4 pt-3 pb-5 space-y-2 shadow-lg">
-      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-plum-900 hover:bg-roseblush-100 hover:text-berry-700 transition-colors">About</a>
-      <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-plum-900 hover:bg-roseblush-100 hover:text-berry-700 transition-colors">Services</a>
-      <a href="#projects" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-plum-900 hover:bg-roseblush-100 hover:text-berry-700 transition-colors">Featured Projects</a>
-      <a href="#pricing" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-plum-900 hover:bg-roseblush-100 hover:text-berry-700 transition-colors">Pricing/Packages</a>
-      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-plum-900 hover:bg-roseblush-100 hover:text-berry-700 transition-colors">Contact</a>
-      <div class="pt-2">
-        <a href="#contact" class="mobile-nav-link flex items-center justify-center gap-2 w-full px-4 py-3.5 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-sm font-semibold shadow-md">
-          <i data-lucide="calendar-check" class="w-4 h-4"></i>
-          <span>Book Free Consultation</span>
-        </a>
-      </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="stat"><b>Top 1 Local GBP</b><p>JS House Painting Service Map Visibility</p></div>
+      <div class="stat"><b>56 Interactions</b><p>Google Business Profile, Jul–Dec 2026 (my own painting business)</p></div>
+      <div class="stat"><b>Lean &amp; Practical</b><p>Fast, Cost-Efficient Systems &amp; Automations</p></div>
+      <div class="stat"><b>5 Live</b><p>Working Projects You Can Open &amp; Try</p></div>
     </div>
-  </header>
+  </div>
+</section>
 
-  <!-- =========================================================
-       2. HERO SECTION (#about)
-  ========================================================== -->
-  <section id="about" class="hero-pattern relative overflow-hidden text-white">
-    <div class="hero-grid-overlay absolute inset-0 pointer-events-none"></div>
-
-    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
-      <div class="max-w-3xl">
-        <!-- Pill Badge -->
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-roseblush-300/30 text-roseblush-300 text-xs sm:text-sm font-medium mb-6 backdrop-blur-sm">
-          <span class="w-2 h-2 rounded-full bg-roseblush-400 animate-pulse"></span>
-          <span>Google Ads, Local SEO &amp; Marketing Automation Specialist</span>
-        </div>
-
-        <!-- Headline -->
-        <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] leading-[1.15] tracking-tight text-white mb-6">
-          Helping Businesses Scale with
-          <span class="text-transparent bg-clip-text bg-gradient-to-r from-roseblush-300 via-pink-200 to-roseblush-400">
-            Google Ads, Local SEO &amp; Smart Automation
-          </span>
-        </h1>
-
-        <!-- Subheadline -->
-        <p class="text-base sm:text-lg text-pink-100/90 leading-relaxed mb-8 max-w-2xl">
-          Hi! I'm <strong class="text-white font-semibold">Dez Solis</strong> — a performance-focused digital specialist helping local service businesses, e-commerce brands, and growing teams generate qualified leads, rank on Google Search &amp; Maps, and automate repetitive workflows across <strong class="text-roseblush-300 font-medium">Davao City</strong>, the <strong class="text-roseblush-300 font-medium">Philippines</strong>, and international markets like <strong class="text-roseblush-300 font-medium">Australia</strong>.
-        </p>
-
-        <!-- Hero CTAs -->
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 mb-14">
-          <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-berry-600 hover:bg-berry-500 text-white font-semibold text-sm sm:text-base shadow-lg shadow-berry-950/50 border border-roseblush-400/30 transition-all active:scale-95">
-            <i data-lucide="sparkles" class="w-4 h-4"></i>
-            <span>Book Free Consultation</span>
-          </a>
-          <a href="#projects" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm sm:text-base border border-white/20 transition-all active:scale-95">
-            <span>Explore Live Projects</span>
-            <i data-lucide="arrow-down-right" class="w-4 h-4 text-roseblush-300"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- 4 Key Metric Cards -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="rounded-2xl bg-white/[0.07] border border-roseblush-300/20 p-5 backdrop-blur-sm hover:bg-white/[0.11] transition-colors">
-          <div class="font-display font-extrabold text-2xl sm:text-3xl text-roseblush-300 mb-1">Top 1 Local GBP </div>
-          <p class="text-xs sm:text-sm text-pink-100/85 leading-snug">JS House Painting Service Map Visibility</p>
-        </div>
-
-        <div class="rounded-2xl bg-white/[0.07] border border-roseblush-300/20 p-5 backdrop-blur-sm hover:bg-white/[0.11] transition-colors">
-          <div class="font-display font-extrabold text-2xl sm:text-3xl text-roseblush-300 mb-1">AU &amp; PH</div>
-          <p class="text-xs sm:text-sm text-pink-100/85 leading-snug">Multi-Market Campaign &amp; Local Growth Experience</p>
-        </div>
-
-        <div class="rounded-2xl bg-white/[0.07] border border-roseblush-300/20 p-5 backdrop-blur-sm hover:bg-white/[0.11] transition-colors">
-          <div class="font-display font-extrabold text-2xl sm:text-3xl text-roseblush-300 mb-1">Lean & Practical</div>
-          <p class="text-xs sm:text-sm text-pink-100/85 leading-snug">Fast, Cost-Efficient Systems & Automations</p>
-        </div>
-
-        <div class="rounded-2xl bg-white/[0.07] border border-roseblush-300/20 p-5 backdrop-blur-sm hover:bg-white/[0.11] transition-colors">
-          <div class="font-display font-extrabold text-2xl sm:text-3xl text-roseblush-300 mb-1">5+ Live</div>
-          <p class="text-xs sm:text-sm text-pink-100/85 leading-snug">Production Web Apps, Funnels &amp; Client Systems</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- =========================================================
-2B. ABOUT ME SECTION (#about)
-  ========================================================== -->
-  <section id="about" class="py-14 sm:py-20 bg-white border-b border-roseblush-border">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="rounded-3xl bg-roseblush-50 border border-roseblush-border p-6 sm:p-10 shadow-sm flex flex-col md:flex-row items-center gap-8">
-        <div class="shrink-0">
-          <img
-            src="./dez-solis.PNG"
-            alt="Dez Solis"
-            class="w-40 h-40 sm:w-48 sm:h-48 rounded-2xl object-cover object-top border-4 border-white shadow-md"
-          />
-        </div>
-
-        <div class="flex-1 text-center md:text-left">
-          <span class="inline-block px-3 py-1 rounded-full bg-roseblush-200 text-berry-700 text-xs font-bold uppercase tracking-wider mb-3">
-            About Me
-          </span>
-          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-plum-900 tracking-tight mb-3">
-            Hands-On Growth &amp; Automation Builder
-          </h2>
-          <p class="text-sm sm:text-base text-plum-700 leading-relaxed mb-4">
-            Based in Davao City, Philippines, I combine paid search execution, local SEO, and practical automation to help businesses capture more leads without bloated software costs. From managing Google Ads accounts for local and international clients to ranking local service businesses on Google Maps and building custom lead-routing workflows, I focus on systems that are clean, reliable, and built for real daily operations.
-          </p>
-          <div class="flex flex-wrap items-center justify-center md:justify-start gap-2 text-xs font-semibold text-berry-700">
-            <span class="px-3 py-1.5 rounded-xl bg-white border border-roseblush-border">Google Ads &amp; GA4</span>
-            <span class="px-3 py-1.5 rounded-xl bg-white border border-roseblush-border">Local SEO &amp; GBP</span>
-            <span class="px-3 py-1.5 rounded-xl bg-white border border-roseblush-border">GoHighLevel &amp; Webhooks</span>
-            <span class="px-3 py-1.5 rounded-xl bg-white border border-roseblush-border">Custom Web Tools</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       3. SERVICES SECTION (#services)
-  ========================================================== -->
-  <section id="services" class="py-16 sm:py-24 bg-roseblush-50 border-b border-roseblush-border">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Section Header -->
-      <div class="max-w-2xl mb-12">
-        <span class="inline-block px-3 py-1 rounded-full bg-roseblush-200 text-berry-700 text-xs font-bold uppercase tracking-wider mb-3">
-          Core Capabilities
-        </span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-plum-900 tracking-tight mb-3">
-          Full-Stack Growth Systems Built for Measurable ROI
-        </h2>
-        <p class="text-sm sm:text-base text-plum-700 leading-relaxed">
-          From high-converting paid traffic and local map dominance to automated lead routing and custom interactive tools.
-        </p>
-      </div>
-
-      <!-- 4 Service Cards -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <!-- Card 1: Google Ads Management -->
-        <div class="rounded-2xl bg-white border border-roseblush-border p-6 sm:p-8 shadow-sm hover:shadow-md hover:border-berry-500/40 transition-all">
-          <div class="w-12 h-12 rounded-xl bg-roseblush-100 border border-roseblush-300 text-berry-700 flex items-center justify-center mb-5">
-            <i data-lucide="target" class="w-6 h-6"></i>
-          </div>
-          <h3 class="font-display font-bold text-xl text-plum-900 mb-2.5">Google Ads Management</h3>
-          <p class="text-sm text-plum-700 leading-relaxed mb-5">
-            Search &amp; Video campaign setup, keyword research, negative keyword sculpting, conversion tracking (GA4 &amp; GTM), and ROI optimization for AU &amp; PH accounts.
-          </p>
-          <ul class="space-y-2 text-xs sm:text-sm text-plum-700">
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>High-intent Search &amp; YouTube Video campaigns</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>GA4 &amp; Google Tag Manager conversion tracking</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>Continuous search-term &amp; CPA optimization</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Card 2: Google Business Profile & Local SEO -->
-        <div class="rounded-2xl bg-white border border-roseblush-border p-6 sm:p-8 shadow-sm hover:shadow-md hover:border-berry-500/40 transition-all">
-          <div class="w-12 h-12 rounded-xl bg-roseblush-100 border border-roseblush-300 text-berry-700 flex items-center justify-center mb-5">
-            <i data-lucide="map-pin" class="w-6 h-6"></i>
-          </div>
-          <h3 class="font-display font-bold text-xl text-plum-900 mb-2.5">Google Business Profile &amp; Local SEO</h3>
-          <p class="text-sm text-plum-700 leading-relaxed mb-5">
-            Profile optimization, citation building, Local 3-Pack ranking strategies, review velocity workflows, and automated GBP posting systems.
-          </p>
-          <ul class="space-y-2 text-xs sm:text-sm text-plum-700">
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>Google Maps Local 3-Pack ranking strategies</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>Consistent local citations &amp; category tuning</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>Automated GBP posting &amp; review velocity</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Card 3: Marketing Automation & GoHighLevel -->
-        <div class="rounded-2xl bg-white border border-roseblush-border p-6 sm:p-8 shadow-sm hover:shadow-md hover:border-berry-500/40 transition-all">
-          <div class="w-12 h-12 rounded-xl bg-roseblush-100 border border-roseblush-300 text-berry-700 flex items-center justify-center mb-5">
-            <i data-lucide="workflow" class="w-6 h-6"></i>
-          </div>
-          <h3 class="font-display font-bold text-xl text-plum-900 mb-2.5">Marketing Automation &amp; GoHighLevel</h3>
-          <p class="text-sm text-plum-700 leading-relaxed mb-5">
-            GoHighLevel funnels, CRM pipelines, Make.com + Google Sheets + Telegram human-in-the-loop workflows, and automated lead alerts.
-          </p>
-          <ul class="space-y-2 text-xs sm:text-sm text-plum-700">
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>GoHighLevel CRM pipelines &amp; booking funnels</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>Make.com + Google Sheets + Telegram workflows</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>Instant mobile lead alerts &amp; approval gates</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Card 4: AI Web Apps & Digital Products -->
-        <div class="rounded-2xl bg-white border border-roseblush-border p-6 sm:p-8 shadow-sm hover:shadow-md hover:border-berry-500/40 transition-all">
-          <div class="w-12 h-12 rounded-xl bg-roseblush-100 border border-roseblush-300 text-berry-700 flex items-center justify-center mb-5">
-            <i data-lucide="sparkles" class="w-6 h-6"></i>
-          </div>
-          <h3 class="font-display font-bold text-xl text-plum-900 mb-2.5">AI Web Apps &amp; Digital Products</h3>
-          <p class="text-sm text-plum-700 leading-relaxed mb-5">
-            Custom interactive web apps, quote calculators, booking tools, and digital product storefronts built with modern web stacks and deployed on Vercel.
-          </p>
-          <ul class="space-y-2 text-xs sm:text-sm text-plum-700">
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>Interactive calculators &amp; reservation web apps</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>AI-powered coaching &amp; digital activity tools</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i>
-              <span>Fast, mobile-first deployment on Vercel</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       4. FEATURED PROJECTS & CASE STUDIES (#projects)
-  ========================================================== -->
-  <section id="projects" class="py-16 sm:py-24 bg-white border-b border-roseblush-border">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Header + Category Filter Tabs -->
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
-        <div class="max-w-xl">
-          <span class="inline-block px-3 py-1 rounded-full bg-roseblush-200 text-berry-700 text-xs font-bold uppercase tracking-wider mb-3">
-            Featured Case Studies
-          </span>
-          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-plum-900 tracking-tight mb-3">
-            Real Projects, Live Systems &amp; Proven Results
-          </h2>
-          <p class="text-sm sm:text-base text-plum-700 leading-relaxed">
-            Explore live web applications, local SEO engines, and automated booking workflows built for real businesses and learners.
-          </p>
-        </div>
-
-        <!-- Category Filter Buttons -->
-        <div id="project-filters" class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter projects by category">
-          <button type="button" data-filter="All" class="filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-berry-600 text-white shadow-sm transition-all">
-            All
-          </button>
-          <button type="button" data-filter="Local SEO & Web" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-roseblush-100 text-plum-700 hover:bg-roseblush-200 border border-roseblush-border transition-all">
-            Local SEO &amp; Web
-          </button>
-          <button type="button" data-filter="AI & Automation" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-roseblush-100 text-plum-700 hover:bg-roseblush-200 border border-roseblush-border transition-all">
-            AI &amp; Automation
-          </button>
-        </div>
-      </div>
-
-      <!-- Dynamic Projects Grid -->
-      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Populated via JavaScript -->
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       5. PRICING / PACKAGES SECTION (#pricing)
-  ========================================================== -->
-  <section id="pricing" class="py-16 sm:py-24 bg-roseblush-50 border-b border-roseblush-border">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Centered Header -->
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <span class="inline-block px-3 py-1 rounded-full bg-roseblush-200 text-berry-700 text-xs font-bold uppercase tracking-wider mb-3">
-          Engagement Options
-        </span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-plum-900 tracking-tight mb-3">
-          Flexible Packages Tailored to Your Growth Stage
-        </h2>
-        <p class="text-sm sm:text-base text-plum-700 leading-relaxed">
-          Select a solution below to pre-fill your consultation request and get a custom roadmap for your business.
-        </p>
-      </div>
-
-      <!-- 3 Pricing Cards -->
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-        <!-- Package 1: Local SEO & GBP Boost -->
-        <div class="rounded-2xl bg-white border border-roseblush-border p-6 sm:p-8 flex flex-col justify-between shadow-sm">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-3 py-1 rounded-full bg-roseblush-100 text-berry-700 text-xs font-bold">
-                For Local Service Businesses
-              </span>
-              <i data-lucide="map-pinned" class="w-5 h-5 text-berry-600"></i>
-            </div>
-            <h3 class="font-display font-bold text-xl text-plum-900 mb-2">Local SEO &amp; GBP Boost</h3>
-            <p class="text-sm text-plum-700 leading-relaxed mb-6">
-              Ideal for contractors, clinics, and local brands aiming to dominate Google Maps in their service area.
-            </p>
-            <ul class="space-y-3 text-sm text-plum-700 mb-8">
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-berry-600 mt-0.5 shrink-0"></i>
-                <span>GBP full audit &amp; optimization</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-berry-600 mt-0.5 shrink-0"></i>
-                <span>Local 3-Pack keyword targeting</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-berry-600 mt-0.5 shrink-0"></i>
-                <span>Weekly GBP posts &amp; review strategy</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-berry-600 mt-0.5 shrink-0"></i>
-                <span>Monthly local visibility report</span>
-              </li>
-            </ul>
-          </div>
-          <button type="button" onclick="selectPackage('Local SEO & GBP Boost')" class="w-full py-3.5 px-4 rounded-xl bg-berry-950 hover:bg-berry-800 text-white font-semibold text-sm transition-all active:scale-95">
-            Inquire About This Package &rarr;
-          </button>
-        </div>
-
-        <!-- Package 2: Google Ads Growth Management (Featured / Most Popular) -->
-        <div class="relative rounded-2xl bg-gradient-to-b from-berry-950 to-berry-900 text-white border-2 border-berry-500 p-6 sm:p-8 flex flex-col justify-between shadow-xl shadow-berry-900/15">
-          <div class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-berry-600 text-white text-xs font-bold tracking-wide shadow-md">
-            Most Popular
-          </div>
-
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-3 py-1 rounded-full bg-white/10 text-roseblush-300 text-xs font-bold">
-                High-Intent Lead Generation
-              </span>
-              <i data-lucide="trending-up" class="w-5 h-5 text-roseblush-300"></i>
-            </div>
-            <h3 class="font-display font-bold text-xl text-white mb-2">Google Ads Growth Management</h3>
-            <p class="text-sm text-pink-100/85 leading-relaxed mb-6">
-              Full-funnel Search &amp; Video campaign management built to capture ready-to-buy leads with tracked ROI.
-            </p>
-            <ul class="space-y-3 text-sm text-pink-50 mb-8">
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-roseblush-300 mt-0.5 shrink-0"></i>
-                <span>High-intent Search &amp; Video campaign setup</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-roseblush-300 mt-0.5 shrink-0"></i>
-                <span>GA4 &amp; conversion tracking verification</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-roseblush-300 mt-0.5 shrink-0"></i>
-                <span>Weekly search term &amp; bid optimization</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-roseblush-300 mt-0.5 shrink-0"></i>
-                <span>High-converting landing page alignment</span>
-              </li>
-            </ul>
-          </div>
-          <button type="button" onclick="selectPackage('Google Ads Growth Management')" class="w-full py-3.5 px-4 rounded-xl bg-berry-600 hover:bg-berry-500 text-white font-semibold text-sm shadow-lg transition-all active:scale-95">
-            Inquire About This Package &rarr;
-          </button>
-        </div>
-
-        <!-- Package 3: Custom Automation & Web System -->
-        <div class="rounded-2xl bg-white border border-roseblush-border p-6 sm:p-8 flex flex-col justify-between shadow-sm">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-3 py-1 rounded-full bg-roseblush-100 text-berry-700 text-xs font-bold">
-                For Scaling Teams &amp; Creators
-              </span>
-              <i data-lucide="cpu" class="w-5 h-5 text-berry-600"></i>
-            </div>
-            <h3 class="font-display font-bold text-xl text-plum-900 mb-2">Custom Automation &amp; Web System</h3>
-            <p class="text-sm text-plum-700 leading-relaxed mb-6">
-              Eliminate manual follow-ups and launch custom interactive web tools, booking flows, or digital storefronts.
-            </p>
-            <ul class="space-y-3 text-sm text-plum-700 mb-8">
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-berry-600 mt-0.5 shrink-0"></i>
-                <span>Custom Make.com or GoHighLevel workflow</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-berry-600 mt-0.5 shrink-0"></i>
-                <span>Google Sheets &amp; Telegram lead alerts</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-berry-600 mt-0.5 shrink-0"></i>
-                <span>Custom landing page or interactive web tool</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-berry-600 mt-0.5 shrink-0"></i>
-                <span>Human-in-the-loop AI content pipeline</span>
-              </li>
-            </ul>
-          </div>
-          <button type="button" onclick="selectPackage('Custom Automation & Web System')" class="w-full py-3.5 px-4 rounded-xl bg-berry-950 hover:bg-berry-800 text-white font-semibold text-sm transition-all active:scale-95">
-            Inquire About This Package &rarr;
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       6. CONTACT & PROJECT INQUIRY SECTION (#contact)
-  ========================================================== -->
-  <section id="contact" class="py-16 sm:py-24 bg-white">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Header -->
-      <div class="max-w-2xl mb-12">
-        <span class="inline-block px-3 py-1 rounded-full bg-roseblush-200 text-berry-700 text-xs font-bold uppercase tracking-wider mb-3">
-          Get In Touch
-        </span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-plum-900 tracking-tight mb-3">
-          Let's Build Your Next Growth System
-        </h2>
-        <p class="text-sm sm:text-base text-plum-700 leading-relaxed">
-          Reach out directly via Email, WhatsApp, or Viber, or prepare a project brief below for a tailored response.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <!-- Left Column: Direct Contact Cards (5 cols) -->
-        <div class="lg:col-span-5 space-y-4">
-          <!-- Email Card -->
-          <div class="rounded-2xl bg-roseblush-50 border border-roseblush-border p-5 sm:p-6">
-            <div class="flex items-start gap-4">
-              <div class="w-11 h-11 rounded-xl bg-roseblush-200 text-berry-700 flex items-center justify-center shrink-0">
-                <i data-lucide="mail" class="w-5 h-5"></i>
-              </div>
-              <div class="min-w-0 flex-1">
-                <div class="text-xs font-bold uppercase tracking-wider text-berry-700 mb-0.5">Direct Email</div>
-                <div class="font-display font-bold text-base sm:text-lg text-plum-900 break-all mb-3">
-                  dezsolution08@gmail.com
-                </div>
-                <div class="flex flex-wrap items-center gap-2">
-                  <button type="button" onclick="copyEmailAddress()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-xs font-semibold shadow-sm transition-all active:scale-95">
-                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                    <span>Copy Email</span>
-                  </button>
-                  <a href="mailto:dezsolution08@gmail.com" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-roseblush-100 text-plum-900 border border-roseblush-border text-xs font-semibold transition-all">
-                    <i data-lucide="send" class="w-3.5 h-3.5 text-berry-600"></i>
-                    <span>Send Email</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- WhatsApp Card -->
-          <div class="rounded-2xl bg-roseblush-50 border border-roseblush-border p-5 sm:p-6">
-            <div class="flex items-start gap-4">
-              <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-                <i data-lucide="message-circle" class="w-5 h-5"></i>
-              </div>
-              <div class="flex-1">
-                <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-0.5">WhatsApp Direct</div>
-                <div class="font-display font-bold text-base sm:text-lg text-plum-900 mb-3">
-                  0930 056 4102
-                </div>
-                <a href="https://wa.me/639300564102" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition-all active:scale-95">
-                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                  <span>Chat on WhatsApp</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Viber Card -->
-          <div class="rounded-2xl bg-roseblush-50 border border-roseblush-border p-5 sm:p-6">
-            <div class="flex items-start gap-4">
-              <div class="w-11 h-11 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
-                <i data-lucide="phone-call" class="w-5 h-5"></i>
-              </div>
-              <div class="flex-1">
-                <div class="text-xs font-bold uppercase tracking-wider text-purple-700 mb-0.5">Viber Direct</div>
-                <div class="font-display font-bold text-base sm:text-lg text-plum-900 mb-3">
-                  0930 056 4102
-                </div>
-                <a href="viber://chat?number=%2B639300564102" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-semibold shadow-sm transition-all active:scale-95">
-                  <i data-lucide="message-square" class="w-3.5 h-3.5"></i>
-                  <span>Open Viber Chat</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Column: Interactive Project Inquiry Form (7 cols) -->
-        <div class="lg:col-span-7 rounded-2xl bg-roseblush-50 border border-roseblush-border p-6 sm:p-8 shadow-sm">
-          <h3 class="font-display font-bold text-xl text-plum-900 mb-1.5">Send a Project Inquiry</h3>
-          <p class="text-xs sm:text-sm text-plum-700 mb-6">
-            Fill in your project details below to generate an instant inquiry ready to send via Email or WhatsApp.
-          </p>
-
-          <form id="inquiry-form" class="space-y-4">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="client-name" class="block text-xs font-semibold text-plum-900 mb-1.5">Your Name *</label>
-                <input id="client-name" type="text" required placeholder="e.g., Maria Santos" class="w-full px-4 py-3 rounded-xl bg-white border border-roseblush-border text-sm text-plum-900 placeholder:text-plum-500/60 focus:outline-none focus:ring-2 focus:ring-berry-600/30 focus:border-berry-600" />
-              </div>
-              <div>
-                <label for="client-email" class="block text-xs font-semibold text-plum-900 mb-1.5">Your Email *</label>
-                <input id="client-email" type="email" required placeholder="e.g., maria@business.com" class="w-full px-4 py-3 rounded-xl bg-white border border-roseblush-border text-sm text-plum-900 placeholder:text-plum-500/60 focus:outline-none focus:ring-2 focus:ring-berry-600/30 focus:border-berry-600" />
-              </div>
-            </div>
-
-            <div>
-              <label for="service-package" class="block text-xs font-semibold text-plum-900 mb-1.5">Service / Package</label>
-              <select id="service-package" class="w-full px-4 py-3 rounded-xl bg-white border border-roseblush-border text-sm text-plum-900 focus:outline-none focus:ring-2 focus:ring-berry-600/30 focus:border-berry-600">
-                <option value="Google Ads Management">Google Ads Management</option>
-                <option value="Google Ads Growth Management">Google Ads Growth Management</option>
-                <option value="Local SEO & GBP Boost">Local SEO &amp; GBP Boost</option>
-                <option value="Custom Automation & Web System">Custom Automation &amp; Web System</option>
-                <option value="AI Web App or Digital Product">AI Web App or Digital Product</option>
-              </select>
-            </div>
-
-            <div>
-              <label for="project-details" class="block text-xs font-semibold text-plum-900 mb-1.5">Project Details *</label>
-              <textarea id="project-details" rows="4" required placeholder="Tell me about your business, target location (PH/AU/Global), and current goals..." class="w-full px-4 py-3 rounded-xl bg-white border border-roseblush-border text-sm text-plum-900 placeholder:text-plum-500/60 focus:outline-none focus:ring-2 focus:ring-berry-600/30 focus:border-berry-600"></textarea>
-            </div>
-
-            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-berry-600 hover:bg-berry-700 text-white font-semibold text-sm sm:text-base shadow-md shadow-berry-600/20 flex items-center justify-center gap-2 transition-all active:scale-95">
-              <i data-lucide="send" class="w-4 h-4"></i>
-              <span>Prepare &amp; Send Inquiry</span>
-            </button>
-          </form>
-
-          <!-- Confirmation Summary Box (Hidden until form submit) -->
-          <div id="form-confirmation" class="hidden mt-6 rounded-2xl bg-white border border-berry-500/40 p-5 sm:p-6 shadow-sm">
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <div class="flex items-center gap-2 text-berry-700 font-display font-bold text-base">
-                <i data-lucide="check-circle" class="w-5 h-5"></i>
-                <span>Your Inquiry Brief is Ready!</span>
-              </div>
-              <button type="button" onclick="resetInquiryForm()" class="text-xs font-semibold text-plum-500 hover:text-berry-700 underline">
-                Edit Details
-              </button>
-            </div>
-
-            <pre id="inquiry-summary-text" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-plum-700 bg-roseblush-50 border border-roseblush-border rounded-xl p-4 mb-4"></pre>
-
-            <div class="flex flex-col sm:flex-row gap-3">
-              <a id="send-via-email-btn" href="mailto:dezsolution08@gmail.com" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition-all">
-                <i data-lucide="mail" class="w-4 h-4"></i>
-                <span>Send via Email</span>
-              </a>
-              <a id="send-via-whatsapp-btn" href="https://wa.me/639300564102" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition-all">
-                <i data-lucide="message-circle" class="w-4 h-4"></i>
-                <span>Send via WhatsApp</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       7. CLEAN FOOTER (NO DOWNLOAD BUTTON)
-  ========================================================== -->
-  <footer class="bg-berry-950 text-pink-100 border-t border-berry-900">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
-        <!-- Brand -->
-        <div class="max-w-sm">
-          <div class="flex items-center gap-3 mb-3">
-            <div class="w-9 h-9 rounded-xl bg-berry-600 text-white font-display font-extrabold text-sm flex items-center justify-center">
-              DS
-            </div>
-            <span class="font-display font-bold text-lg text-white">Dez Solis</span>
-          </div>
-          <p class="text-xs sm:text-sm text-pink-100/75 leading-relaxed">
-            Google Ads, Local SEO &amp; Marketing Automation Specialist helping businesses grow with measurable, zero-bloat digital systems.
-          </p>
-        </div>
-
-        <!-- Quick Navigation Links -->
-        <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm font-medium text-pink-100/85">
-          <a href="#about" class="hover:text-roseblush-300 transition-colors">About</a>
-          <a href="#services" class="hover:text-roseblush-300 transition-colors">Services</a>
-          <a href="#projects" class="hover:text-roseblush-300 transition-colors">Featured Projects</a>
-          <a href="#pricing" class="hover:text-roseblush-300 transition-colors">Pricing/Packages</a>
-          <a href="#contact" class="hover:text-roseblush-300 transition-colors">Contact</a>
-        </div>
-
-        <!-- Direct Contact Buttons -->
-        <div class="flex flex-wrap items-center gap-2.5">
-          <a href="mailto:dezsolution08@gmail.com" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-white transition-colors">
-            <i data-lucide="mail" class="w-3.5 h-3.5 text-roseblush-300"></i>
-            <span>Email</span>
-          </a>
-          <a href="https://wa.me/639300564102" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-white transition-colors">
-            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-300"></i>
-            <span>WhatsApp</span>
-          </a>
-          <a href="viber://chat?number=%2B639300564102" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-white transition-colors">
-            <i data-lucide="phone" class="w-3.5 h-3.5 text-purple-300"></i>
-            <span>Viber</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-pink-100/60">
-        <p>&copy; 2026 Dez Solis. All rights reserved.</p>
-        <p>Davao City, Philippines &bull; Serving PH, AU &amp; Global Clients</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- =========================================================
-       8. CASE STUDY MODAL (#case-study-modal)
-  ========================================================== -->
-  <div id="case-study-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-berry-950/75 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white border border-roseblush-border shadow-2xl">
-      <!-- Modal Top Header -->
-      <div class="bg-gradient-to-r from-berry-950 to-berry-800 text-white p-6 sm:p-7 flex items-start justify-between gap-4">
-        <div>
-          <span id="modal-category" class="inline-block px-3 py-1 rounded-full bg-white/15 text-roseblush-300 text-xs font-bold mb-2">
-            Category
-          </span>
-          <h3 id="modal-title" class="font-display font-extrabold text-xl sm:text-2xl text-white">
-            Project Title
-          </h3>
-          <p id="modal-subtitle" class="text-xs sm:text-sm text-pink-100/85 mt-1">
-            Project Subtitle
-          </p>
-        </div>
-        <button type="button" onclick="closeCaseStudyModal()" aria-label="Close modal" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors shrink-0">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
-
-      <!-- Modal Content -->
-      <div class="p-6 sm:p-7 space-y-5">
-        <div>
-          <h4 class="text-xs font-bold uppercase tracking-wider text-berry-700 mb-1.5">The Challenge</h4>
-          <p id="modal-challenge" class="text-sm text-plum-700 leading-relaxed"></p>
-        </div>
-
-        <div>
-          <h4 class="text-xs font-bold uppercase tracking-wider text-berry-700 mb-1.5">The Solution</h4>
-          <p id="modal-solution" class="text-sm text-plum-700 leading-relaxed"></p>
-        </div>
-
-        <div>
-          <h4 class="text-xs font-bold uppercase tracking-wider text-berry-700 mb-1.5">Key Results</h4>
-          <div id="modal-results" class="rounded-xl bg-roseblush-100 border border-roseblush-300 p-4 text-sm font-medium text-plum-900"></div>
-        </div>
-
-        <div>
-          <h4 class="text-xs font-bold uppercase tracking-wider text-berry-700 mb-2">Tools &amp; Stack</h4>
-          <div id="modal-tags" class="flex flex-wrap gap-2"></div>
-        </div>
-
-        <div class="pt-3 border-t border-roseblush-border flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-          <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-sm font-semibold shadow-sm transition-all">
-            <span>Visit Live Project</span>
-            <i data-lucide="external-link" class="w-4 h-4"></i>
-          </a>
-          <button type="button" onclick="closeCaseStudyModal()" class="px-5 py-3 rounded-xl bg-roseblush-100 hover:bg-roseblush-200 text-plum-900 text-sm font-semibold transition-colors">
-            Close Case Study
-          </button>
+<section id="about" class="py-14 sm:py-20 bg-white border-b border-roseblush-border">
+  <div class="wrap">
+    <div class="rounded-3xl bg-roseblush-50 border border-roseblush-border p-6 sm:p-10 shadow-sm flex flex-col md:flex-row items-center gap-8">
+      <img src="./dez-solis.PNG" alt="Dez Solis" class="shrink-0 w-40 h-40 sm:w-48 sm:h-48 rounded-2xl object-cover object-top border-4 border-white shadow-md">
+      <div class="flex-1 text-center md:text-left">
+        <span class="tag">About Me</span>
+        <h2 class="h2 text-2xl sm:text-3xl">Hands-On Growth &amp; Automation Builder</h2>
+        <p class="txt mb-4">Based in Davao City, Philippines, I combine paid search execution, local SEO, and practical automation to help businesses capture more leads without bloated software costs. From Google Ads campaigns and conversion tracking to ranking local service businesses on Google Maps and building custom lead-routing workflows, I focus on systems that are clean, reliable, and built for real daily operations.</p>
+        <div class="flex flex-wrap justify-center md:justify-start gap-2 text-xs font-semibold text-berry-700">
+          <span class="ab">Google Ads &amp; GA4</span><span class="ab">Local SEO &amp; GBP</span><span class="ab">GoHighLevel &amp; Webhooks</span><span class="ab">Custom Web Tools</span>
         </div>
       </div>
     </div>
   </div>
+</section>
 
-  <!-- =========================================================
-       9. TOAST NOTIFICATION
-  ========================================================== -->
-  <div id="toast-notification" class="hidden fixed bottom-5 right-5 z-50 flex items-center gap-2.5 px-4 py-3 rounded-xl bg-berry-950 text-white text-xs sm:text-sm font-medium shadow-xl border border-roseblush-400/30">
-    <i data-lucide="check-circle-2" class="w-4 h-4 text-roseblush-300 shrink-0"></i>
-    <span id="toast-message">Copied to clipboard!</span>
+<section id="services" class="sec bg-roseblush-50">
+  <div class="wrap">
+    <div class="max-w-2xl mb-12">
+      <span class="tag">Core Capabilities</span>
+      <h2 class="h2">Full-Stack Growth Systems Built for Measurable ROI</h2>
+      <p class="txt">From high-converting paid traffic and local map visibility to automated lead routing and custom interactive tools.</p>
+    </div>
+    <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
   </div>
+</section>
 
-  <!-- =========================================================
-       10. INTERACTIVE JAVASCRIPT LOGIC
-  ========================================================== -->
-  <script>
-    // 1. Case Study Data Store
-    const projectsData = [
-      {
-        id: 'js-house-painting',
-        title: 'JS House Painting Services',
-        subtitle: 'Davao City Residential & Commercial Repainting Brand',
-        category: 'Local SEO & Web',
-        icon: 'paintbrush',
-        summary: 'Achieved Top 1 Google Local 3-Pack ranking, built an interactive labor quote calculator & website on Systeme.io, and automated local GBP content workflows.',
-        challenge: 'Needed consistent inbound painting inquiries in Davao City without relying solely on word-of-mouth referrals or expensive paid ad spend.',
-        solution: 'Engineered a full Google Business Profile optimization plan, built a fast conversion-focused site with an interactive labor quote calculator on Systeme.io (jshousepainting.online), and set up automated local GBP content workflows.',
-        results: 'Ranked Top 1 in the Google Local 3-Pack for high-intent Davao painting searches and streamlined customer quote inquiries.',
-        tags: ['Google Business Profile', 'Local SEO', 'Systeme.io', 'Quote Calculator'],
-        liveUrl: 'https://jshousepainting.online'
-      },
-      {
-        id: 'accent-aid-bot',
-        title: 'Accent Aid Bot',
-        subtitle: 'Interactive AI English Speaking & Job Interview Coach',
-        category: 'AI & Automation',
-        icon: 'mic',
-        summary: 'Interactive AI English speaking and job interview coach web app built with React, Tailwind, and Gemini API for real-time communication practice.',
-        challenge: 'Job seekers and remote professionals needed an accessible, judgment-free practice partner to build confidence in spoken English and interview answers.',
-        solution: 'Designed and deployed Accent Aid Bot on Vercel using React, Tailwind CSS, and the Gemini API to deliver real-time communication feedback, pronunciation tips, and interview coaching.',
-        results: 'Live interactive AI web application helping learners practice spoken English and interview readiness anytime on mobile or desktop.',
-        tags: ['React', 'Tailwind CSS', 'Gemini API', 'Vercel'],
-        liveUrl: 'https://accent-aid-bot.vercel.app'
-      },
-      {
-        id: 'toril-lechon-club',
-        title: 'Toril Lechon Club',
-        subtitle: 'Online Lechon Reservation & Instant Order Alert System',
-        category: 'AI & Automation',
-        icon: 'shopping-bag',
-        summary: 'Online lechon reservation web application integrated with Make.com and instant Telegram order notifications for streamlined local order management.',
-        challenge: 'Manual order-taking across multiple chat threads caused delays in confirming event dates, lechon sizes, and delivery schedules.',
-        solution: 'Built a mobile-friendly reservation web app connected via Make.com webhooks to log orders automatically and trigger instant Telegram notifications for rapid confirmation.',
-        results: 'Zero missed reservations and faster order confirmation turnaround during peak weekend and holiday bookings.',
-        tags: ['Web App', 'Make.com', 'Telegram Bot', 'Order Automation'],
-       liveUrl: 'https://pantry-platform-starter.lovable.app',
-      },
-      {
-        id: 'playnest-kids-app',
-        title: 'PlayNest Interactive Kids Learning App & Activity Bundle',
-        subtitle: 'Digital Interactive Coloring, Phonics & Printable Learning Bundle',
-        category: 'AI & Automation',
-        icon: 'palette',
-        summary: 'Digital children\'s learning product featuring interactive coloring pages, phonics/audio assistance, and printable activity bundles.',
-        challenge: 'Parents wanted screen time that combines playful creativity with early reading/phonics guidance plus offline printable worksheets.',
-        solution: 'Created PlayNest — an interactive browser-based kids coloring and phonics app paired with downloadable, ready-to-print activity bundles.',
-        results: 'Engaging dual digital-and-printable learning product designed for effortless tablet and mobile use.',
-        tags: ['Interactive Web App', 'Phonics Audio', 'Digital Product', 'Kids Education'],
-       liveUrl: 'https://playnest-bundle.vercel.app/',
-      },
-      {
-        id: 'glow-and-style-ph',
-        title: 'Glow & Style PH',
-        subtitle: 'Google Sheets-Powered Curated Mini-Storefront',
-        category: 'Local SEO & Web',
-        icon: 'sparkles',
-        summary: 'Curated online mini-storefront powered by Google Sheets for home gadgets, kitchen essentials, beauty items, and lifestyle finds.',
-        challenge: 'Updating product catalogs, prices, and affiliate/checkout links manually in code slowed down daily social commerce promotions.',
-        solution: 'Built a lightweight, mobile-first storefront synced directly with Google Sheets so new home, kitchen, and beauty products go live immediately upon sheet updates.',
-        results: 'Zero-maintenance product catalog updates and fast mobile browsing experience for social shoppers.',
-        tags: ['Google Sheets CMS', 'E-Commerce Storefront', 'Mobile-First UI', 'Vercel'],
-       liveUrl: 'https://glow-and-style-ph.pages.dev/',
-      }
-    ];
+<section id="projects" class="sec bg-white">
+  <div class="wrap">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+      <div class="max-w-xl">
+        <span class="tag">Featured Case Studies</span>
+        <h2 class="h2">Live Projects &amp; Case Studies</h2>
+        <p class="txt">Working demos and live systems I've built. Each one is labeled so you know if it's my own business, a live product, or a demo.</p>
+      </div>
+      <div id="filters" class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter projects by category"></div>
+    </div>
+    <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
 
-    // 2. Render Project Cards
-    function renderProjects(filterCategory = 'All') {
-      const grid = document.getElementById('projects-grid');
-      if (!grid) return;
+<section id="pricing" class="sec bg-roseblush-50">
+  <div class="wrap">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="tag">Engagement Options</span>
+      <h2 class="h2">Flexible Packages Tailored to Your Growth Stage</h2>
+      <p class="txt">Select a solution below to pre-fill your consultation request and get a custom roadmap for your business.</p>
+    </div>
+    <div id="pricing-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch"></div>
+  </div>
+</section>
 
-      const filtered = filterCategory === 'All'
-        ? projectsData
-        : projectsData.filter(project => project.category === filterCategory);
-
-      grid.innerHTML = filtered.map(project => `
-        <article class="rounded-2xl bg-roseblush-50 border border-roseblush-border overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md hover:border-berry-500/40 transition-all group">
+<section id="contact" class="sec bg-white !border-b-0">
+  <div class="wrap">
+    <div class="max-w-2xl mb-12">
+      <span class="tag">Get In Touch</span>
+      <h2 class="h2">Let's Build Your Next Growth System</h2>
+      <p class="txt">Reach out directly via Email, WhatsApp, or Viber, or prepare a project brief below for a tailored response.</p>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div id="contact-cards" class="lg:col-span-5 space-y-4"></div>
+      <div class="lg:col-span-7 rounded-2xl bg-roseblush-50 border border-roseblush-border p-6 sm:p-8 shadow-sm">
+        <h3 class="font-display font-bold text-xl mb-1.5">Send a Project Inquiry</h3>
+        <p class="text-xs sm:text-sm text-plum-700 mb-6">Fill in your project details below to generate an instant inquiry ready to send via Email or WhatsApp.</p>
+        <form id="inquiry-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div><label for="client-name" class="lbl">Your Name *</label><input id="client-name" type="text" required placeholder="e.g., Maria Santos" class="inp"></div>
+            <div><label for="client-email" class="lbl">Your Email *</label><input id="client-email" type="email" required placeholder="e.g., maria@business.com" class="inp"></div>
+          </div>
           <div>
-            <!-- Card Top Banner -->
-            <div class="bg-gradient-to-r from-berry-950 to-berry-800 p-5 text-white flex items-start justify-between gap-3">
-              <div>
-                <span class="inline-block px-2.5 py-0.5 rounded-full bg-white/15 text-roseblush-300 text-[11px] font-bold tracking-wide mb-2">
-                  ${project.category}
-                </span>
-                <h3 class="font-display font-bold text-lg leading-snug text-white group-hover:text-roseblush-300 transition-colors">
-                  ${project.title}
-                </h3>
-                <p class="text-xs text-pink-100/80 mt-0.5">${project.subtitle}</p>
-              </div>
-              <div class="w-9 h-9 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center shrink-0 text-roseblush-300">
-                <i data-lucide="${project.icon}" class="w-4 h-4"></i>
-              </div>
-            </div>
-
-            <!-- Card Body -->
-            <div class="p-5">
-              <p class="text-sm text-plum-700 leading-relaxed mb-4">
-                ${project.summary}
-              </p>
-              <div class="flex flex-wrap gap-1.5">
-                ${project.tags.map(tag => `
-                  <span class="px-2.5 py-1 rounded-lg bg-white border border-roseblush-border text-[11px] font-medium text-plum-700">
-                    ${tag}
-                  </span>
-                `).join('')}
-              </div>
-            </div>
+            <label for="service-package" class="lbl">Service / Package</label>
+            <select id="service-package" class="inp">
+              <option>Google Ads Management</option><option>Google Ads Growth Management</option><option>Local SEO &amp; GBP Boost</option><option>Custom Automation &amp; Web System</option><option>AI Web App or Digital Product</option>
+            </select>
           </div>
-
-          <!-- Card Footer Button -->
-          <div class="px-5 pb-5 pt-2">
-            <button type="button" onclick="openCaseStudyModal('${project.id}')" class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-berry-600 text-berry-700 hover:text-white border border-roseblush-border hover:border-berry-600 text-xs sm:text-sm font-semibold transition-all flex items-center justify-center gap-1.5">
-              <span>View Case Study</span>
-              <span>&rarr;</span>
-            </button>
+          <div><label for="project-details" class="lbl">Project Details *</label><textarea id="project-details" rows="4" required placeholder="Tell me about your business, target location (PH/AU/Global), and current goals..." class="inp"></textarea></div>
+          <button type="submit" class="btn btn-b w-full !py-3.5 sm:text-base"><i data-lucide="send" class="w-4 h-4"></i><span>Prepare &amp; Send Inquiry</span></button>
+        </form>
+        <div id="form-confirmation" class="hidden mt-6 rounded-2xl bg-white border border-berry-500/40 p-5 sm:p-6 shadow-sm">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2 text-berry-700 font-display font-bold"><i data-lucide="check-circle" class="w-5 h-5"></i><span>Your Inquiry Brief is Ready!</span></div>
+            <button type="button" onclick="resetForm()" class="text-xs font-semibold text-plum-500 hover:text-berry-700 underline">Edit Details</button>
           </div>
-        </article>
-      `).join('');
+          <pre id="inquiry-summary-text" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-plum-700 bg-roseblush-50 border border-roseblush-border rounded-xl p-4 mb-4"></pre>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a id="send-via-email-btn" href="mailto:dezsolution08@gmail.com" class="btn btn-b flex-1"><i data-lucide="mail" class="w-4 h-4"></i><span>Send via Email</span></a>
+            <a id="send-via-whatsapp-btn" href="https://wa.me/639300564102" target="_blank" rel="noopener noreferrer" class="btn bg-emerald-600 hover:bg-emerald-700 flex-1"><i data-lucide="message-circle" class="w-4 h-4"></i><span>Send via WhatsApp</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      if (window.lucide) {
-        lucide.createIcons();
-      }
-    }
+<footer class="bg-berry-950 text-pink-100 border-t border-berry-900">
+  <div class="wrap py-12">
+    <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
+      <div class="max-w-sm">
+        <div class="flex items-center gap-3 mb-3"><div class="w-9 h-9 rounded-xl bg-berry-600 text-white font-display font-extrabold text-sm flex items-center justify-center">DS</div><span class="font-display font-bold text-lg text-white">Dez Solis</span></div>
+        <p class="text-xs sm:text-sm text-pink-100/75 leading-relaxed">Google Ads, Local SEO &amp; Marketing Automation Specialist helping businesses grow with measurable, practical digital systems.</p>
+      </div>
+      <div id="foot-nav" class="flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm font-medium text-pink-100/85"></div>
+      <div class="flex flex-wrap items-center gap-2.5 text-xs font-semibold text-white">
+        <a href="mailto:dezsolution08@gmail.com" class="btn !px-3.5 !py-2 !text-xs bg-white/10 hover:bg-white/15 border border-white/15"><i data-lucide="mail" class="w-3.5 h-3.5 text-roseblush-300"></i><span>Email</span></a>
+        <a href="https://wa.me/639300564102" target="_blank" rel="noopener noreferrer" class="btn !px-3.5 !py-2 !text-xs bg-white/10 hover:bg-white/15 border border-white/15"><i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-300"></i><span>WhatsApp</span></a>
+        <a href="viber://chat?number=%2B639300564102" class="btn !px-3.5 !py-2 !text-xs bg-white/10 hover:bg-white/15 border border-white/15"><i data-lucide="phone" class="w-3.5 h-3.5 text-purple-300"></i><span>Viber</span></a>
+      </div>
+    </div>
+    <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-pink-100/60">
+      <p>&copy; 2026 Dez Solis. All rights reserved.</p>
+      <p>Davao City, Philippines &bull; Open to remote clients worldwide</p>
+    </div>
+  </div>
+</footer>
 
-    // 3. Project Category Filter Handlers
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => {
-          b.classList.remove('active', 'bg-berry-600', 'text-white', 'shadow-sm');
-          b.classList.add('bg-roseblush-100', 'text-plum-700', 'border', 'border-roseblush-border');
-        });
-        btn.classList.add('active', 'bg-berry-600', 'text-white', 'shadow-sm');
-        btn.classList.remove('bg-roseblush-100', 'text-plum-700', 'border', 'border-roseblush-border');
+<div id="case-study-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-berry-950/75 mb" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white border border-roseblush-border shadow-2xl">
+    <div class="bg-gradient-to-r from-berry-950 to-berry-800 text-white p-6 sm:p-7 flex items-start justify-between gap-4">
+      <div>
+        <span id="modal-category" class="inline-block px-3 py-1 rounded-full bg-white/15 text-roseblush-300 text-xs font-bold mb-2"></span>
+        <h3 id="modal-title" class="font-display font-extrabold text-xl sm:text-2xl"></h3>
+        <p id="modal-subtitle" class="text-xs sm:text-sm text-pink-100/85 mt-1"></p>
+      </div>
+      <button type="button" onclick="closeModal()" aria-label="Close modal" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 shrink-0"><i data-lucide="x" class="w-5 h-5"></i></button>
+    </div>
+    <div id="modal-images" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-3 p-4 bg-roseblush-100 border-b border-roseblush-border"></div>
+    <div class="p-6 sm:p-7 space-y-5">
+      <div><h4 class="text-xs font-bold uppercase tracking-wider text-berry-700 mb-1.5">The Challenge</h4><p id="modal-challenge" class="text-sm text-plum-700 leading-relaxed"></p></div>
+      <div><h4 class="text-xs font-bold uppercase tracking-wider text-berry-700 mb-1.5">The Solution</h4><p id="modal-solution" class="text-sm text-plum-700 leading-relaxed"></p></div>
+      <div><h4 class="text-xs font-bold uppercase tracking-wider text-berry-700 mb-1.5">Key Results</h4><div id="modal-results" class="rounded-xl bg-roseblush-100 border border-roseblush-300 p-4 text-sm font-medium text-plum-900"></div></div>
+      <div><h4 class="text-xs font-bold uppercase tracking-wider text-berry-700 mb-2">Tools &amp; Stack</h4><div id="modal-tags" class="flex flex-wrap gap-2"></div></div>
+      <div class="pt-3 border-t border-roseblush-border flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+        <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-b !px-5 !py-3"><span>Visit Live Project</span><i data-lucide="external-link" class="w-4 h-4"></i></a>
+        <button type="button" onclick="closeModal()" class="px-5 py-3 rounded-xl bg-roseblush-100 hover:bg-roseblush-200 text-plum-900 text-sm font-semibold">Close Case Study</button>
+      </div>
+    </div>
+  </div>
+</div>
 
-        renderProjects(btn.getAttribute('data-filter'));
-      });
-    });
+<div id="toast" class="hidden fixed bottom-5 right-5 z-50 flex items-center gap-2.5 px-4 py-3 rounded-xl bg-berry-950 text-white text-xs sm:text-sm font-medium shadow-xl border border-roseblush-400/30">
+  <i data-lucide="check-circle-2" class="w-4 h-4 text-roseblush-300 shrink-0"></i><span id="toast-msg"></span>
+</div>
 
-    // 4. Case Study Modal Functions
-    function openCaseStudyModal(projectId) {
-      const project = projectsData.find(p => p.id === projectId);
-      if (!project) return;
+<script>
+const links=[['about','About'],['services','Services'],['projects','Featured Projects'],['pricing','Pricing/Packages'],['contact','Contact']];
+const $=id=>document.getElementById(id);
 
-      document.getElementById('modal-category').textContent = project.category;
-      document.getElementById('modal-title').textContent = project.title;
-      document.getElementById('modal-subtitle').textContent = project.subtitle;
-      document.getElementById('modal-challenge').textContent = project.challenge;
-      document.getElementById('modal-solution').textContent = project.solution;
-      document.getElementById('modal-results').textContent = project.results;
+const services=[
+['target','Google Ads Management','Search & Video campaign setup, keyword research, negative keyword sculpting, conversion tracking (GA4 & GTM), and ongoing campaign optimization.',['High-intent Search & YouTube Video campaigns','GA4 & Google Tag Manager conversion tracking','Continuous search-term & CPA optimization']],
+['map-pin','Google Business Profile & Local SEO','Profile optimization, citation building, Local 3-Pack ranking strategies, review velocity workflows, and automated GBP posting systems.',['Google Maps Local 3-Pack ranking strategies','Consistent local citations & category tuning','Automated GBP posting & review velocity']],
+['workflow','Marketing Automation & GoHighLevel','GoHighLevel funnels, CRM pipelines, Make.com + Google Sheets + Telegram human-in-the-loop workflows, and automated lead alerts.',['GoHighLevel CRM pipelines & booking funnels','Make.com + Google Sheets + Telegram workflows','Instant mobile lead alerts & approval gates']],
+['sparkles','AI Web Apps & Digital Products','Custom interactive web apps, quote calculators, booking tools, and digital product storefronts built with modern web stacks and deployed on Vercel.',['Interactive calculators & reservation web apps','AI-powered coaching & digital activity tools','Fast, mobile-first deployment on Vercel']]
+];
 
-      const tagsContainer = document.getElementById('modal-tags');
-      tagsContainer.innerHTML = project.tags.map(tag => `
-        <span class="px-3 py-1 rounded-lg bg-roseblush-100 border border-roseblush-300 text-xs font-semibold text-berry-700">
-          ${tag}
-        </span>
-      `).join('');
+const packages=[
+['For Local Service Businesses','map-pinned','Local SEO & GBP Boost','Ideal for contractors, clinics, and local brands aiming to stand out on Google Maps in their service area.',['GBP full audit & optimization','Local 3-Pack keyword targeting','Weekly GBP posts & review strategy','Monthly local visibility report']],
+['High-Intent Lead Generation','trending-up','Google Ads Growth Management','Full-funnel Search & Video campaign management built to capture ready-to-buy leads with tracked ROI.',['High-intent Search & Video campaign setup','GA4 & conversion tracking verification','Weekly search term & bid optimization','High-converting landing page alignment'],1],
+['For Scaling Teams & Creators','cpu','Custom Automation & Web System','Eliminate manual follow-ups and launch custom interactive web tools, booking flows, or digital storefronts.',['Custom Make.com or GoHighLevel workflow','Google Sheets & Telegram lead alerts','Custom landing page or interactive web tool','Human-in-the-loop AI content pipeline']]
+];
 
-      const liveLink = document.getElementById('modal-live-link');
-      if (project.liveUrl && project.liveUrl.startsWith('http')) {
-        liveLink.href = project.liveUrl;
-        liveLink.target = '_blank';
-        liveLink.onclick = null;
-        liveLink.querySelector('span').textContent = 'Visit Live Project';
-      } else {
-        liveLink.href = '#contact';
-        liveLink.removeAttribute('target');
-        liveLink.onclick = () => closeCaseStudyModal();
-        liveLink.querySelector('span').textContent = 'Request Live Demo';
-      }
+const contacts=[
+['mail','bg-roseblush-200 text-berry-700','text-berry-700','Direct Email','dezsolution08@gmail.com',`<button type="button" onclick="copyEmail()" class="btn btn-b !px-3.5 !py-2 !text-xs"><i data-lucide="copy" class="w-3.5 h-3.5"></i><span>Copy Email</span></button><a href="mailto:dezsolution08@gmail.com" class="btn !px-3.5 !py-2 !text-xs bg-white text-plum-900 border border-roseblush-border hover:bg-roseblush-100"><i data-lucide="send" class="w-3.5 h-3.5 text-berry-600"></i><span>Send Email</span></a>`],
+['message-circle','bg-emerald-100 text-emerald-700','text-emerald-700','WhatsApp Direct','0930 056 4102',`<a href="https://wa.me/639300564102" target="_blank" rel="noopener noreferrer" class="btn !text-xs bg-emerald-600 hover:bg-emerald-700"><i data-lucide="external-link" class="w-3.5 h-3.5"></i><span>Chat on WhatsApp</span></a>`],
+['phone-call','bg-purple-100 text-purple-700','text-purple-700','Viber Direct','0930 056 4102',`<a href="viber://chat?number=%2B639300564102" class="btn !text-xs bg-purple-600 hover:bg-purple-700"><i data-lucide="message-square" class="w-3.5 h-3.5"></i><span>Open Viber Chat</span></a>`]
+];
 
-      const modal = document.getElementById('case-study-modal');
-      modal.classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
+const cats=['All','Local SEO & Web','AI & Automation','Digital Products'];
+let cur='All';
 
-      if (window.lucide) {
-        lucide.createIcons();
-      }
-    }
+const projects=[
+{
+id:'js-house-painting',title:'JS House Painting Service',subtitle:'Davao City Residential & Commercial Repainting Brand',
+category:'Local SEO & Web',status:'My Own Business',icon:'paintbrush',
+summary:'Built the online presence of a local painting business: optimized Google Business Profile, a conversion-focused website with an interactive labor quote calculator, and automated GBP content workflows.',
+challenge:'Needed consistent inbound painting inquiries in Davao City without relying solely on word-of-mouth referrals or expensive paid ad spend.',
+solution:'Optimized the Google Business Profile, built a conversion-focused site with an interactive labor quote calculator on Systeme.io (jshousepainting.online), and set up automated local GBP content workflows.',
+results:`<ul class="list-disc pl-5 space-y-1.5"><li><strong>56</strong> Business Profile interactions and <strong>15</strong> calls in 6 months (Jul–Dec 2026, source: Google Business Profile Performance)</li><li>Quote calculator and automated GBP posting live in production</li><li class="font-normal text-plum-500">Baseline period. Updated results: Jan 2027.</li></ul>`,
+tags:['Google Business Profile','Local SEO','Systeme.io','Quote Calculator'],
+liveUrl:'https://jshousepainting.online',
+images:[
+  {src:'./jshp-gbp.png',alt:'Google Business Profile Performance — 56 interactions (Jul–Dec 2026)'},
+  {src:'./jshp-gbp-calls.png',alt:'Google Business Profile Performance — 15 calls (Jul–Dec 2026)'}
+]
+},
+{
+id:'glow-and-style-ph',title:'Glow & Style PH',subtitle:'Google Sheets-Powered Curated Mini-Storefront',
+category:'Digital Products',status:'Live Product',icon:'sparkles',
+summary:'Curated online mini-storefront powered by Google Sheets for home gadgets, kitchen essentials, beauty items, and lifestyle finds.',
+challenge:'Updating product catalogs, prices, and affiliate/checkout links manually in code slowed down daily social commerce promotions.',
+solution:'Built a lightweight, mobile-first storefront synced directly with Google Sheets so new home, kitchen, and beauty products go live immediately upon sheet updates.',
+results:'Live and in use. Products update from a Google Sheet with no code changes, and the store has already earned affiliate commission.',
+tags:['Google Sheets CMS','Affiliate Storefront','Mobile-First UI'],
+liveUrl:'https://glow-and-style-ph.pages.dev/'
+},
+{
+id:'accent-aid-bot',title:'Accent Aid Bot',subtitle:'Interactive AI English Speaking & Job Interview Coach',
+category:'AI & Automation',status:'Demo Project',icon:'mic',
+summary:'Interactive AI English speaking and job interview coach web app built with React, Tailwind, and Gemini API for real-time communication practice.',
+challenge:'Explored how AI can give job seekers a judgment-free place to practice spoken English and interview answers.',
+solution:'Designed and deployed Accent Aid Bot on Vercel using React, Tailwind CSS, and the Gemini API to deliver real-time communication feedback, pronunciation tips, and interview coaching.',
+results:'Working demo: a live web app for speaking practice and interview coaching on mobile or desktop.',
+tags:['React','Tailwind CSS','Gemini API','Vercel'],
+liveUrl:'https://accent-aid-bot.vercel.app'
+},
+{
+id:'toril-lechon-club',title:'Toril Lechon Club',subtitle:'Online Lechon Reservation & Instant Order Alert System',
+category:'AI & Automation',status:'Demo Project',icon:'shopping-bag',
+summary:'Online lechon reservation web app that saves orders to a database and sends instant Telegram notifications for streamlined local order management.',
+challenge:'Built as a concept for local food businesses that take orders across many chat threads, where event dates, sizes, and delivery schedules get lost.',
+solution:'Built a mobile-friendly reservation web app that saves each order to a database, shows it on an admin page, and sends an instant Telegram notification for rapid confirmation.',
+results:'Working demo: each reservation is saved to a database and triggers an instant Telegram alert (tested end-to-end).',
+tags:['Web App','Database + Admin Page','Telegram Bot','Order Automation'],
+liveUrl:'https://pantry-platform-starter.lovable.app',image:'./lechon-telegram.png',imageAlt:'Telegram notification of a test reservation from the Toril Lechon Club demo'
+},
+{
+id:'playnest-kids-app',title:'PlayNest Kids Learning App',subtitle:'Interactive Coloring, Phonics & Printable Learning Bundle',
+category:'Digital Products',status:'Demo Project',icon:'palette',
+summary:"Digital children's learning product featuring interactive coloring pages, phonics/audio assistance, and printable activity bundles.",
+challenge:'Explored a screen-time product that combines playful creativity with early reading/phonics guidance plus offline printable worksheets.',
+solution:'Created PlayNest, an interactive browser-based kids coloring and phonics app paired with downloadable, ready-to-print activity bundles.',
+results:'Working demo: interactive coloring and phonics app with a printable bundle, designed for tablet and mobile.',
+tags:['Interactive Web App','Phonics Audio','Digital Product','Kids Education'],
+liveUrl:'https://playnest-bundle.vercel.app/'
+}
+];
 
-    function closeCaseStudyModal() {
-      const modal = document.getElementById('case-study-modal');
-      modal.classList.add('hidden');
-      document.body.style.overflow = '';
-    }
+function renderFilters(){
+  $('filters').innerHTML=cats.map(c=>`<button type="button" onclick="setFilter('${c}')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all ${c===cur?'bg-berry-600 text-white shadow-sm':'bg-roseblush-100 text-plum-700 hover:bg-roseblush-200 border border-roseblush-border'}">${c}</button>`).join('');
+}
+function setFilter(c){cur=c;renderFilters();renderProjects();}
 
-    // Close modal on backdrop click or Escape key
-    document.getElementById('case-study-modal').addEventListener('click', (e) => {
-      if (e.target.id === 'case-study-modal') {
-        closeCaseStudyModal();
-      }
-    });
+function renderProjects(){
+  const list=cur==='All'?projects:projects.filter(p=>p.category===cur);
+  $('projects-grid').innerHTML=list.map(p=>`
+  <article class="rounded-2xl bg-roseblush-50 border border-roseblush-border overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md hover:border-berry-500/40 transition-all group">
+    <div>
+      <div class="bg-gradient-to-r from-berry-950 to-berry-800 p-5 text-white flex items-start justify-between gap-3">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 rounded-full bg-white/15 text-roseblush-300 text-[11px] font-bold tracking-wide mb-2">${p.category} • ${p.status}</span>
+          <h3 class="font-display font-bold text-lg leading-snug group-hover:text-roseblush-300 transition-colors">${p.title}</h3>
+          <p class="text-xs text-pink-100/80 mt-0.5">${p.subtitle}</p>
+        </div>
+        <div class="w-9 h-9 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center shrink-0 text-roseblush-300"><i data-lucide="${p.icon}" class="w-4 h-4"></i></div>
+      </div>
+      <div class="p-5">
+        <p class="text-sm text-plum-700 leading-relaxed mb-4">${p.summary}</p>
+        <div class="flex flex-wrap gap-1.5">${p.tags.map(t=>`<span class="chip">${t}</span>`).join('')}</div>
+      </div>
+    </div>
+    <div class="px-5 pb-5 pt-2">
+      <button type="button" onclick="openModal('${p.id}')" class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-berry-600 text-berry-700 hover:text-white border border-roseblush-border hover:border-berry-600 text-xs sm:text-sm font-semibold transition-all">View Case Study &rarr;</button>
+    </div>
+  </article>`).join('');
+  icons();
+}
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        closeCaseStudyModal();
-      }
-    });
+function openModal(id){
+  const p=projects.find(x=>x.id===id); if(!p) return;
+  $('modal-category').textContent=`${p.category} • ${p.status}`;
+  $('modal-title').textContent=p.title;
+  $('modal-subtitle').textContent=p.subtitle;
+  $('modal-challenge').textContent=p.challenge;
+  $('modal-solution').textContent=p.solution;
+  $('modal-results').innerHTML=p.results;
+  $('modal-tags').innerHTML=p.tags.map(t=>`<span class="px-3 py-1 rounded-lg bg-roseblush-100 border border-roseblush-300 text-xs font-semibold text-berry-700">${t}</span>`).join('');
+  const box=$('modal-images');
+  const imgs=p.images||(p.image?[{src:p.image,alt:p.imageAlt||p.title}]:[]);
+  if(imgs.length){
+    box.className=`grid grid-cols-1 ${imgs.length>1?'sm:grid-cols-2':''} gap-3 p-4 bg-roseblush-100 border-b border-roseblush-border`;
+    box.innerHTML=imgs.map(x=>`<img src="${x.src}" alt="${x.alt}" onerror="this.remove()" class="w-full max-h-64 object-contain rounded-xl border border-roseblush-border bg-white shadow-sm">`).join('');
+  }else{
+    box.className='hidden';
+    box.innerHTML='';
+  }
+  const a=$('modal-live-link'),s=a.querySelector('span');
+  if(p.liveUrl&&p.liveUrl.startsWith('http')){a.href=p.liveUrl;a.target='_blank';a.onclick=null;s.textContent='Visit Live Project';}
+  else{a.href='#contact';a.removeAttribute('target');a.onclick=closeModal;s.textContent='Request Live Demo';}
+  $('case-study-modal').classList.remove('hidden');
+  document.body.style.overflow='hidden';
+  icons();
+}
+function closeModal(){$('case-study-modal').classList.add('hidden');document.body.style.overflow='';}
 
-    // 5. Select Package & Scroll to Contact Form
-    function selectPackage(packageName) {
-      const selectEl = document.getElementById('service-package');
-      if (selectEl) {
-        selectEl.value = packageName;
-      }
-      const contactSection = document.getElementById('contact');
-      if (contactSection) {
-        contactSection.scrollIntoView({ behavior: 'smooth' });
-      }
-      showToast(`Selected "${packageName}" — complete your details below!`);
-    }
+function selectPackage(name){
+  $('service-package').value=name;
+  $('contact').scrollIntoView({behavior:'smooth'});
+  toast(`Selected "${name}" — complete your details below!`);
+}
+function copyEmail(){
+  const e='dezsolution08@gmail.com';
+  (navigator.clipboard?navigator.clipboard.writeText(e):Promise.reject()).then(()=>toast('Copied '+e+' to clipboard!')).catch(()=>toast('Email: '+e));
+}
+let tt;
+function toast(m){$('toast-msg').textContent=m;$('toast').classList.remove('hidden');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.add('hidden'),3200);}
+function icons(){if(window.lucide)lucide.createIcons();}
 
-    // 6. Copy Email with Fallback
-    function copyEmailAddress() {
-      const email = 'dezsolution08@gmail.com';
-      const tempInput = document.createElement('textarea');
-      tempInput.value = email;
-      tempInput.setAttribute('readonly', '');
-      tempInput.style.position = 'absolute';
-      tempInput.style.left = '-9999px';
-      document.body.appendChild(tempInput);
-      tempInput.select();
+const form=$('inquiry-form'),conf=$('form-confirmation');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=$('client-name').value.trim(),m=$('client-email').value.trim(),s=$('service-package').value,d=$('project-details').value.trim();
+  if(!n||!m||!d){toast('Please complete all required fields.');return;}
+  const t=`Hi Dez Solis,\n\nName: ${n}\nEmail: ${m}\nService/Package: ${s}\n\nProject Details:\n${d}`;
+  $('inquiry-summary-text').textContent=t;
+  $('send-via-email-btn').href=`mailto:dezsolution08@gmail.com?subject=${encodeURIComponent(`Project Inquiry: ${s} — ${n}`)}&body=${encodeURIComponent(t)}`;
+  $('send-via-whatsapp-btn').href=`https://wa.me/639300564102?text=${encodeURIComponent(t)}`;
+  form.classList.add('hidden');conf.classList.remove('hidden');
+  icons();
+  toast('Project inquiry prepared! Choose Email or WhatsApp to send.');
+});
+function resetForm(){conf.classList.add('hidden');form.classList.remove('hidden');}
 
-      try {
-        document.execCommand('copy');
-        showToast('Copied dezsolution08@gmail.com to clipboard!');
-      } catch (err) {
-        showToast('Email: dezsolution08@gmail.com');
-      } finally {
-        document.body.removeChild(tempInput);
-      }
-    }
+document.addEventListener('DOMContentLoaded',()=>{
+  $('nav-d').innerHTML=links.map(([h,l])=>`<a href="#${h}" class="hover:text-berry-600 transition-colors py-2">${l}</a>`).join('');
+  $('foot-nav').innerHTML=links.map(([h,l])=>`<a href="#${h}" class="hover:text-roseblush-300 transition-colors">${l}</a>`).join('');
+  $('mmenu').innerHTML=links.map(([h,l])=>`<a href="#${h}" class="mlink block px-4 py-3 rounded-xl text-sm font-semibold hover:bg-roseblush-100 hover:text-berry-700 transition-colors">${l}</a>`).join('')
+    +`<a href="#contact" class="mlink btn btn-b w-full !py-3.5 mt-2"><i data-lucide="calendar-check" class="w-4 h-4"></i><span>Book Free Consultation</span></a>`;
+  document.querySelectorAll('.mlink').forEach(a=>a.addEventListener('click',()=>$('mmenu').classList.add('hidden')));
+  $('mbtn').addEventListener('click',()=>$('mmenu').classList.toggle('hidden'));
 
-    // 7. Interactive Project Inquiry Form Handler
-    const inquiryForm = document.getElementById('inquiry-form');
-    const formConfirmation = document.getElementById('form-confirmation');
+  $('services-grid').innerHTML=services.map(([i,t,d,b])=>`
+    <div class="card hover:shadow-md hover:border-berry-500/40 transition-all">
+      <div class="ico"><i data-lucide="${i}" class="w-6 h-6"></i></div>
+      <h3 class="font-display font-bold text-xl mb-2.5">${t}</h3>
+      <p class="text-sm text-plum-700 leading-relaxed mb-5">${d}</p>
+      <ul class="space-y-2 text-sm text-plum-700">${b.map(x=>`<li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-berry-600 shrink-0"></i><span>${x}</span></li>`).join('')}</ul>
+    </div>`).join('');
 
-    inquiryForm.addEventListener('submit', (e) => {
-      e.preventDefault();
+  $('pricing-grid').innerHTML=packages.map(([k,i,t,d,f,pop])=>`
+    <div class="${pop?'relative rounded-2xl bg-gradient-to-b from-berry-950 to-berry-900 text-white border-2 border-berry-500 p-6 sm:p-8 flex flex-col justify-between shadow-xl shadow-berry-900/15':'card flex flex-col justify-between'}">
+      ${pop?'<div class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-berry-600 text-white text-xs font-bold tracking-wide shadow-md">Most Popular</div>':''}
+      <div>
+        <div class="flex items-center justify-between gap-2 mb-4">
+          <span class="px-3 py-1 rounded-full text-xs font-bold ${pop?'bg-white/10 text-roseblush-300':'bg-roseblush-100 text-berry-700'}">${k}</span>
+          <i data-lucide="${i}" class="w-5 h-5 ${pop?'text-roseblush-300':'text-berry-600'}"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-2 ${pop?'text-white':''}">${t}</h3>
+        <p class="text-sm leading-relaxed mb-6 ${pop?'text-pink-100/85':'text-plum-700'}">${d}</p>
+        <ul class="space-y-3 text-sm mb-8 ${pop?'text-pink-50':'text-plum-700'}">${f.map(x=>`<li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 mt-0.5 shrink-0 ${pop?'text-roseblush-300':'text-berry-600'}"></i><span>${x}</span></li>`).join('')}</ul>
+      </div>
+      <button type="button" onclick="selectPackage('${t.replace(/'/g,"\\'")}')" class="w-full py-3.5 px-4 rounded-xl font-semibold text-sm transition-all active:scale-95 ${pop?'bg-berry-600 hover:bg-berry-500 text-white shadow-lg':'bg-berry-950 hover:bg-berry-800 text-white'}">Inquire About This Package &rarr;</button>
+    </div>`).join('');
 
-      const name = document.getElementById('client-name').value.trim();
-      const email = document.getElementById('client-email').value.trim();
-      const service = document.getElementById('service-package').value;
-      const details = document.getElementById('project-details').value.trim();
+  $('contact-cards').innerHTML=contacts.map(([i,ib,ic,l,v,a])=>`
+    <div class="rounded-2xl bg-roseblush-50 border border-roseblush-border p-5 sm:p-6 shadow-sm">
+      <div class="flex items-start gap-4">
+        <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 ${ib}"><i data-lucide="${i}" class="w-5 h-5"></i></div>
+        <div class="flex-1 min-w-0">
+          <span class="text-xs font-bold uppercase tracking-wider ${ic}">${l}</span>
+          <p class="font-display font-bold text-base sm:text-lg text-plum-900 break-all mt-0.5">${v}</p>
+          <div class="mt-3 flex flex-wrap gap-2">${a}</div>
+        </div>
+      </div>
+    </div>`).join('');
 
-      if (!name || !email || !details) {
-        showToast('Please complete all required fields.');
-        return;
-      }
+  renderFilters();renderProjects();icons();
+});
 
-      const formattedBrief =
-        `Hi Dez Solis,\n\n` +
-        `Name: ${name}\n` +
-        `Email: ${email}\n` +
-        `Service/Package: ${service}\n\n` +
-        `Project Details:\n${details}`;
-
-      document.getElementById('inquiry-summary-text').textContent = formattedBrief;
-
-      const mailtoSubject = encodeURIComponent(`Project Inquiry: ${service} — ${name}`);
-      const mailtoBody = encodeURIComponent(formattedBrief);
-      document.getElementById('send-via-email-btn').href = `mailto:dezsolution08@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
-
-      const waText = encodeURIComponent(formattedBrief);
-      document.getElementById('send-via-whatsapp-btn').href = `https://wa.me/639300564102?text=${waText}`;
-
-      inquiryForm.classList.add('hidden');
-      formConfirmation.classList.remove('hidden');
-      showToast('Project inquiry prepared! Choose Email or WhatsApp to send.');
-    });
-
-    function resetInquiryForm() {
-      formConfirmation.classList.add('hidden');
-      inquiryForm.classList.remove('hidden');
-    }
-
-    // 8. Toast Notification Helper
-    let toastTimer;
-    function showToast(message) {
-      const toast = document.getElementById('toast-notification');
-      const msgEl = document.getElementById('toast-message');
-      if (!toast || !msgEl) return;
-
-      msgEl.textContent = message;
-      toast.classList.remove('hidden');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toast.classList.add('hidden');
-      }, 3200);
-    }
-
-    // 9. Mobile Navigation Toggle
-    const mobileBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    mobileBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
-    document.querySelectorAll('.mobile-nav-link').forEach(link => {
-      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-    });
-
-    // 10. Initialize on Load
-    document.addEventListener('DOMContentLoaded', () => {
-      renderProjects('All');
-      if (window.lucide) {
-        lucide.createIcons();
-      }
-    });
-  </script>
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('case-study-modal').classList.contains('hidden'))closeModal();});
+$('case-study-modal').addEventListener('click',e=>{if(e.target===$('case-study-modal'))closeModal();});
+</script>
 </body>
 </html>
